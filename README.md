@@ -60,15 +60,15 @@ A weather application built with a graphical interface.
 
 Tech: Python · Kivy
 
-05. 🤖 AI Resume Analyser
+05. 🤖 flask based Resume Analyser
 
 A project exploring how technology can help analyse resumes.
 
 - Login-based interface.
 - Resume analysis concept.
-- Explores the intersection of software development and AI.
+- Explores the intersection of software development.
 
-Tech: Python · AI concepts · Web Development
+Tech: Python · flask concepts · Web Development
 
 ---
 
